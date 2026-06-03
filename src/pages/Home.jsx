@@ -9,7 +9,7 @@ import Footer from "../components/layout/Footer";
 
 function Home() {
   return (
-    <div className="relative min-h-screen bg-slate-950 text-white overflow-hidden">
+    <div className="relative min-h-screen bg-slate-950">
       <div
         className="
           absolute
