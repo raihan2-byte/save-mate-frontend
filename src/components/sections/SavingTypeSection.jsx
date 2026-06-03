@@ -65,8 +65,8 @@ function SavingTypeSection() {
           </h2>
 
           <p className="text-slate-400 mt-5 text-sm md:text-lg">
-            Tidak semua orang harus menabung dengan angka yang sama.
-            Pilih strategi yang paling realistis untuk kondisi finansialmu.
+            Tidak semua orang harus menabung dengan angka yang sama. Pilih
+            strategi yang paling realistis untuk kondisi finansialmu.
           </p>
         </div>
 
@@ -113,8 +113,8 @@ function SavingTypeSection() {
                     item.color === "emerald"
                       ? "bg-emerald-500"
                       : item.color === "cyan"
-                      ? "bg-cyan-500"
-                      : "bg-orange-500"
+                        ? "bg-cyan-500"
+                        : "bg-orange-500"
                   }
                 `}
               />
@@ -127,12 +127,13 @@ function SavingTypeSection() {
                       mb-5
                       px-3
                       py-1.5
+                      mr-1
                       rounded-full
                       bg-cyan-500/15
                       border
                       border-cyan-500/20
                       text-cyan-300
-                      text-xs
+                      text-[10px]
                       font-semibold
                     "
                   >
@@ -146,15 +147,15 @@ function SavingTypeSection() {
                     px-3
                     py-1.5
                     rounded-full
-                    text-xs
+                    text-[10px]
                     font-semibold
 
                     ${
                       item.color === "emerald"
                         ? "bg-emerald-500/15 text-emerald-300"
                         : item.color === "cyan"
-                        ? "bg-cyan-500/15 text-cyan-300"
-                        : "bg-orange-500/15 text-orange-300"
+                          ? "bg-cyan-500/15 text-cyan-300"
+                          : "bg-orange-500/15 text-orange-300"
                     }
                   `}
                 >
