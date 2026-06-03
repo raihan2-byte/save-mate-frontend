@@ -9,22 +9,62 @@ import Footer from "../components/layout/Footer";
 
 function Home() {
   return (
-    <div className="bg-white text-black">
-      <Navbar />
+    <div className="relative min-h-screen bg-slate-950 text-white overflow-hidden">
+      <div
+        className="
+          absolute
+          top-0
+          left-0
+          w-125
+          h-125
+          bg-emerald-500/20
+          blur-[180px]
+          rounded-full
+          pointer-events-none
+        "
+      />
 
-      <HeroSection />
+      <div
+        className="
+          absolute
+          top-40
+          right-0
+          w-125
+          h-125
+          bg-cyan-500/10
+          blur-[180px]
+          rounded-full
+          pointer-events-none
+        "
+      />
 
-      <FeaturesSection />
+      <div
+        className="
+          absolute
+          inset-0
+          opacity-[0.04]
+          bg-[linear-gradient(to_right,#fff_1px,transparent_1px),linear-gradient(to_bottom,#fff_1px,transparent_1px)]
+          bg-size-[60px_60px]
+        "
+      />
 
-      <FoundationSection />
+      <div className="relative z-10">
+        <Navbar />
 
-      <SavingTypeSection />
+        <HeroSection />
 
-      <TestimonialSection />
+        <FeaturesSection />
 
-      <CTASection />
+        <FoundationSection />
 
-      <Footer />
+        <SavingTypeSection />
+
+        <TestimonialSection />
+
+        <CTASection />
+
+        <Footer />
+      </div>
     </div>
   );
 }

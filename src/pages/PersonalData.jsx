@@ -62,7 +62,6 @@ function PersonalData() {
   return (
     <div className="min-h-screen bg-linear-to-br from-slate-50 via-slate-100 to-slate-50 py-10 px-4">
       <div className="max-w-5xl mx-auto">
-        {/* HERO */}
         <div
           className="
             relative
@@ -100,7 +99,6 @@ function PersonalData() {
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-8">
-          {/* DATA PRIBADI */}
           <div className="bg-white rounded-3xl p-8 shadow-[0_0_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-3 mb-6">
               <User className="text-emerald-500" />
@@ -161,7 +159,6 @@ function PersonalData() {
             </div>
           </div>
 
-          {/* FINANSIAL */}
           <div className="bg-white rounded-3xl p-8 shadow-[0_0_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-3 mb-6">
               <Wallet className="text-emerald-500" />
@@ -220,7 +217,6 @@ function PersonalData() {
             </div>
           </div>
 
-          {/* GOAL */}
           <div className="bg-white rounded-3xl p-8 shadow-[0_0_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-3 mb-6">
               <Target className="text-emerald-500" />
@@ -239,7 +235,6 @@ function PersonalData() {
             />
           </div>
 
-          {/* SAVING TYPE */}
           <div className="bg-white rounded-3xl p-8 shadow-[0_0_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-3 mb-6">
               <PiggyBank className="text-emerald-500" />

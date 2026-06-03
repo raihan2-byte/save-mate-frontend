@@ -24,7 +24,6 @@ function Settings() {
           pb-10
         "
       >
-        {/* HEADER */}
         <div className="mb-8">
           <h1 className="text-4xl font-black text-slate-900">
             Settings ⚙️
@@ -35,7 +34,6 @@ function Settings() {
           </p>
         </div>
 
-        {/* PROFILE */}
         <div className="bg-white rounded-3xl p-6 shadow-[0_15px_50px_rgba(15,23,42,0.08)]">
           <div className="flex items-center gap-4">
             <div className="w-16 h-16 rounded-2xl bg-emerald-100 flex items-center justify-center">
@@ -54,9 +52,7 @@ function Settings() {
           </div>
         </div>
 
-        {/* SETTINGS LIST */}
         <div className="mt-8 space-y-4">
-          {/* Salary */}
           <div className="bg-white rounded-3xl p-5 flex items-center justify-between shadow-[0_15px_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-2xl bg-emerald-100 flex items-center justify-center">
@@ -79,7 +75,6 @@ function Settings() {
             </button>
           </div>
 
-          {/* Target */}
           <div className="bg-white rounded-3xl p-5 flex items-center justify-between shadow-[0_15px_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-2xl bg-blue-100 flex items-center justify-center">
@@ -102,7 +97,6 @@ function Settings() {
             </button>
           </div>
 
-          {/* Dark Mode */}
           <div className="bg-white rounded-3xl p-5 flex items-center justify-between shadow-[0_15px_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-2xl bg-slate-100 flex items-center justify-center">
@@ -123,7 +117,6 @@ function Settings() {
             <input type="checkbox" disabled />
           </div>
 
-          {/* Reset */}
           <div className="bg-white rounded-3xl p-5 flex items-center justify-between shadow-[0_15px_50px_rgba(15,23,42,0.08)]">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-2xl bg-red-100 flex items-center justify-center">
@@ -146,7 +139,6 @@ function Settings() {
             </button>
           </div>
 
-          {/* About */}
           <div className="bg-white rounded-3xl p-5 flex items-center gap-4 shadow-[0_15px_50px_rgba(15,23,42,0.08)]">
             <div className="w-12 h-12 rounded-2xl bg-purple-100 flex items-center justify-center">
               <Info className="text-purple-600" size={22} />
